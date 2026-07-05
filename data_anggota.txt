@@ -1,0 +1,9 @@
+Mahasiswa;Andi;M001;Teknik Informatika
+Dosen;Budi;D001;Pemrograman Java
+Karyawan;Citra;K001;Tata Usaha
+Mahasiswa;Andi;M001;Teknik Informatika
+Dosen;Budi;D001;Pemrograman Java
+Karyawan;Citra;K001;Tata Usaha
+Mahasiswa;Andi;M001;Teknik Informatika
+Dosen;Budi;D001;Pemrograman Java
+Karyawan;Citra;K001;Tata Usaha
